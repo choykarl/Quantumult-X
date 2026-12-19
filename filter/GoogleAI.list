@@ -1,0 +1,17 @@
+# Google AI
+# Gemini, AI Studio and NotebookLM
+HOST-SUFFIX,gemini.google.com,Gemini
+HOST-SUFFIX,aistudio.google.com,Gemini
+HOST,generativelanguage.googleapis.com,Gemini
+HOST,notebooklm.google.com,Gemini
+
+# Antigravity and coding assistants
+HOST-KEYWORD,antigravity,Gemini
+HOST,aicode.googleapis.com,Gemini
+HOST,agentaicode.googleapis.com,Gemini
+HOST,cloudcode-pa.googleapis.com,Gemini
+HOST,daily-cloudcode-pa.googleapis.com,Gemini
+HOST,cloudaicompanion.googleapis.com,Gemini
+HOST,businessaicode.googleapis.com,Gemini
+HOST,businessaicode.us.rep.googleapis.com,Gemini
+HOST,businessaicode.eu.rep.googleapis.com,Gemini

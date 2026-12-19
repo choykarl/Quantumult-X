@@ -1,9 +1,26 @@
-# Google AI
-# Gemini, AI Studio and NotebookLM
+# Google AI for Quantumult X
+# Selected domains from blackmatrix7/ios_rule_script, rule/QuantumultX/Gemini/Gemini.list
+# Gemini and the Generative Language API
 HOST-SUFFIX,gemini.google.com,Gemini
-HOST-SUFFIX,aistudio.google.com,Gemini
+HOST-SUFFIX,bard.google.com,Gemini
+HOST-SUFFIX,generativeai.google,Gemini
 HOST,generativelanguage.googleapis.com,Gemini
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,Gemini
+
+# AI Studio, MakerSuite and developer profiles
+HOST-SUFFIX,aistudio.google.com,Gemini
+HOST,ai.google.dev,Gemini
+HOST,makersuite.google.com,Gemini
+HOST,alkalimakersuite-pa.clients6.google.com,Gemini
+HOST,developerprofiles-pa.googleapis.com,Gemini
+HOST,content-developerprofiles-pa.googleapis.com,Gemini
+
+# DeepMind, NotebookLM and Colab
+HOST-SUFFIX,deepmind.com,Gemini
+HOST-SUFFIX,deepmind.google,Gemini
 HOST,notebooklm.google.com,Gemini
+HOST-SUFFIX,colab.research.google.com,Gemini
+HOST-WILDCARD,*-colab.googleusercontent.com,Gemini
 
 # Antigravity and coding assistants
 HOST-KEYWORD,antigravity,Gemini
